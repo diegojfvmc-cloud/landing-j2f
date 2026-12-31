@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<script>try{if(sessionStorage.getItem('j2f-paso'))document.documentElement.classList.add('llega')}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J2F | Rastreo GPS vehicular, TMS y facturación electrónica en Perú</title>
+<meta name="description" content="Software peruano para controlar tu operación: rastreo GPS vehicular, gestión de transporte, facturación electrónica con iKARDEX y desarrollo a medida. Solicita una demostración.">
+<meta name="theme-color" content="#071b31">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/favicon-j2f.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/relieve.webp">
+<link rel="stylesheet" href="css/mock.css?v=8b042add"><link rel="stylesheet" href="css/oscuro.css?v=2f7d396b"><link rel="stylesheet" href="css/comun.css?v=9f492dab">
+<link rel="canonical" href="https://www.j2f.pe/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="J2F | Rastreo GPS vehicular, TMS y facturación electrónica en Perú">
+<meta property="og:description" content="Software peruano para controlar tu operación: rastreo GPS vehicular, gestión de transporte, facturación electrónica con iKARDEX y desarrollo a medida. Solicita una demostración.">
+<meta property="og:image" content="https://www.j2f.pe/assets/og-j2f-marca.jpg">
+<meta property="og:url" content="https://www.j2f.pe/">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"J2F","url":"https://www.j2f.pe/","logo":"https://www.j2f.pe/assets/logo-j2f.png","email":"informes@j2f.pe","telephone":"+51946180268","taxID":"20603946414","address":{"@type":"PostalAddress","streetAddress":"Jr. Pelitres 1880, Urb. San Hilarión","addressLocality":"San Juan de Lurigancho, Lima","addressCountry":"PE"},"sameAs":["https://facebook.com/j2fperu","https://tiktok.com/@j2f.2024"]}</script>
+</head>
+<body class="tema-oscuro"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="p-vigia" viewBox="0 0 100 100"><clipPath id="pc-vigia"><path d="M-20 6H120V94H-20z"/></clipPath><g clip-path="url(#pc-vigia)"><path d="M3 -10L44.77 76.2Q50 87 55.23 76.2L97 -10" fill="none" stroke="currentColor" stroke-width="18"/></g><circle cx="50" cy="20" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol><symbol id="p-ruta" viewBox="0 0 100 100"><clipPath id="pc-ruta"><path d="M-20 6H120V94H-20z"/></clipPath><g clip-path="url(#pc-ruta)"><path d="M19 66L19 30Q19 15 34 15L65 15Q80 15 80 30L80 39Q80 54 65 54L61 54Q46 54 55.94 65.23L92 106" fill="none" stroke="currentColor" stroke-width="18"/></g><circle cx="19" cy="82" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol><symbol id="p-ikardex" viewBox="0 0 100 100"><path d="M26 43L46 43Q50 43 50 47L50 85" fill="none" stroke="currentColor" stroke-width="18"/><path d="M20 85H80" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="50" cy="17" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol><symbol id="p-puerto" viewBox="0 0 100 100"><path d="M19 94L19 34Q19 15 38 15L65 15Q84 15 84 34L84 47Q84 66 65 66L19 66" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="51.5" cy="40.5" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol><symbol id="p-taller" viewBox="0 0 100 100"><path d="M8 15H92M50 15V62" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="50" cy="82" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol></svg>
+<a class="skip" href="#main">Ir al contenido</a>
+<canvas id="map" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="lens"></defs></svg>
+
+<header class="dock glass" data-lens>
+  <a href="#inicio" class="logo"><img src="assets/logo-j2f-oscuro.svg" alt="J2F, inicio" width="92" height="34"></a>
+  <nav id="menu" data-menu aria-label="Principal"><a href="#soluciones">Sistemas</a><a href="#porque">Por qué J2F</a><a href="#proceso">Cómo trabajamos</a><a href="desarrollo-oscuro.html">Desarrollo</a><a href="https://gps.j2f.pe/">Ingresar a GPS</a><a class="tema-m" href="index.html" data-tema="claro"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></g></svg>Cambiar al tema Esencial</a></nav>
+  <div class="temas" role="group" aria-label="Tema del sitio"><a class="tema" href="index.html" data-tema="claro" aria-label="Cambiar al tema Esencial" title="Cambiar al tema Esencial"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></g></svg><span>Esencial</span></a><span class="t-on" aria-current="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ruta Viva</span></div>
+  <a class="btn" href="#contacto">Solicitar demo</a>
+  <button class="burger" data-burger aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main id="main">
+<section class="hero" id="inicio" data-s="inicio" data-cam="520,1080,1.5,0">
+  <div class="hero-t">
+    <h1>Tu operación, en&nbsp;vivo.</h1>
+    <p>J2F desarrolla software para empresas peruanas: rastreo GPS, gestión de transporte, facturación electrónica y sistemas a medida. Sabes qué pasa en tu operación sin tener que preguntar.</p>
+    <div class="acts"><a class="btn" href="#contacto">Solicitar demostración</a><a class="btn btn2 glass" href="#soluciones">Ver sistemas</a></div>
+    <p class="hint">Haz clic en una unidad del mapa para seguirla. Recorridos de ejemplo.</p>
+  </div>
+</section>
+<div class="call glass" id="call" data-lens aria-hidden="true"><b id="c-placa">ABC-123</b><span id="c-via">Panamericana Norte</span><strong id="c-vel">62 km/h</strong></div>
+
+<section class="trust" aria-label="Clientes" data-s="clientes" data-cam="560,1380,1.05,.22">
+  <p>Más de 300 clientes, entre ellos</p>
+  <div class="cinta"><div class="cinta-v"><div class="cinta-p"><ul class="logos"><li><img src="assets/clients/alicorp.webp" alt="Alicorp" decoding="async"></li><li><img src="assets/clients/ransa.webp" alt="Ransa" decoding="async"></li><li><img src="assets/clients/acerosarequipa.webp" alt="Aceros Arequipa" decoding="async"></li><li><img src="assets/clients/buenaventura.webp" alt="Buenaventura" decoding="async"></li><li><img src="assets/clients/falabella.webp" alt="Falabella" decoding="async"></li><li><img src="assets/clients/cemex.webp" alt="Cemex" decoding="async"></li><li><img src="assets/clients/tottus.webp" alt="Tottus" decoding="async"></li><li><img src="assets/clients/marcobre.webp" alt="Marcobre" decoding="async"></li><li><img src="assets/clients/molitalia.webp" alt="Molitalia" decoding="async"></li><li><img src="assets/clients/osinergmin.webp" alt="Osinergmin" decoding="async"></li><li><img src="assets/clients/yura.webp" alt="Yura" decoding="async"></li><li><img src="assets/clients/sutran.webp" alt="Sutran" decoding="async"></li><li><img src="assets/clients/tpp.webp" alt="Terminales Portuarios Peruanos" decoding="async"></li><li><img src="assets/clients/liderman.webp" alt="Liderman" decoding="async"></li><li><img src="assets/clients/trupal.webp" alt="Trupal" decoding="async"></li><li><img src="assets/clients/jas.webp" alt="JAS" decoding="async"></li><li><img src="assets/clients/macisa.webp" alt="Macisa" decoding="async"></li><li><img src="assets/clients/avon.webp" alt="Avon" decoding="async"></li><li><img src="assets/clients/gerovitalis.webp" alt="Gerovitalis" decoding="async"></li></ul><ul class="logos" aria-hidden="true"><li><img src="assets/clients/alicorp.webp" alt="" decoding="async"></li><li><img src="assets/clients/ransa.webp" alt="" decoding="async"></li><li><img src="assets/clients/acerosarequipa.webp" alt="" decoding="async"></li><li><img src="assets/clients/buenaventura.webp" alt="" decoding="async"></li><li><img src="assets/clients/falabella.webp" alt="" decoding="async"></li><li><img src="assets/clients/cemex.webp" alt="" decoding="async"></li><li><img src="assets/clients/tottus.webp" alt="" decoding="async"></li><li><img src="assets/clients/marcobre.webp" alt="" decoding="async"></li><li><img src="assets/clients/molitalia.webp" alt="" decoding="async"></li><li><img src="assets/clients/osinergmin.webp" alt="" decoding="async"></li><li><img src="assets/clients/yura.webp" alt="" decoding="async"></li><li><img src="assets/clients/sutran.webp" alt="" decoding="async"></li><li><img src="assets/clients/tpp.webp" alt="" decoding="async"></li><li><img src="assets/clients/liderman.webp" alt="" decoding="async"></li><li><img src="assets/clients/trupal.webp" alt="" decoding="async"></li><li><img src="assets/clients/jas.webp" alt="" decoding="async"></li><li><img src="assets/clients/macisa.webp" alt="" decoding="async"></li><li><img src="assets/clients/avon.webp" alt="" decoding="async"></li><li><img src="assets/clients/gerovitalis.webp" alt="" decoding="async"></li></ul></div></div><button class="cinta-b" type="button" data-cinta aria-label="Pausar los logos"></button></div>
+</section>
+
+<section class="intro" id="soluciones" data-s="soluciones" data-cam="540,1180,1.5,.1">
+  <h2>Qué puedes resolver con J2F</h2>
+  <p>Busca lo que te pasa hoy y mira el sistema que lo resuelve. Usa solo el que necesitas y suma otro después.</p>
+</section>
+
+<section class="sol sol-gps" data-s="gps" data-cam="520,960,2.5,.05">
+  <div class="sol-t">
+    <h3><span class="caso">No sé dónde están mis unidades hasta que llamo al conductor</span><i class="pr"><svg aria-hidden="true"><use href="#p-vigia"/></svg>&nbsp;Vigía <small>(GPS)</small></i></h3>
+    <p>Rastreo GPS: mira dónde está cada unidad, recibe alertas y revisa su historial cuando lo necesites.</p>
+    <ul class="pts"><li>Monitoreo permanente de tus unidades</li><li>Alertas, historial y reportes</li><li>Soporte las 24 horas, los 7 días</li></ul>
+    <a class="more" href="#contacto" data-interes="Vigía (GPS)">Pedir una demo de GPS</a>
+  </div>
+  <div class="gps-ui" role="img" aria-label="Paneles de rastreo con datos de ejemplo">
+    <div class="glass units"><p><b>ABC-123</b><span>En ruta</span><span>62 km/h</span></p><p><b>AXR-207</b><span>En ruta</span><span>55 km/h</span></p><p><b>C2K-910</b><span class="w">Detenida 12 min</span><span>0 km/h</span></p></div>
+    <div class="glass spd"><p><b>Velocidad del viaje</b><span>km/h</span></p><svg viewBox="0 0 360 120" aria-hidden="true"><g class="ax"><path d="M30 16H356M30 58H356M30 100H356"/><text x="0" y="20">80</text><text x="0" y="62">40</text><text x="8" y="104">0</text><text x="30" y="118">06:00</text><text x="178" y="118">09:00</text><text x="324" y="118">12:00</text></g><path class="ln" d="M30 100L48 78 66 46 86 30 106 26 126 28 146 24 166 34 184 100 206 100 224 62 244 36 264 32 284 28 304 25 326 30 354 35"/></svg></div>
+  </div>
+</section>
+
+<section class="sol sol-tms" data-s="tms" data-cam="760,1400,1.25,.5">
+  <div class="sol-t row">
+    <h3><span class="caso">Coordino los viajes entre mensajes y hojas de cálculo</span><i class="pr"><svg aria-hidden="true"><use href="#p-ruta"/></svg>&nbsp;Ruta <small>(TMS)</small></i></h3>
+    <div><p>Gestión de transporte: organiza órdenes, unidades y conductores en un solo lugar.</p>
+    <a class="more" href="#contacto" data-interes="Ruta (TMS)">Pedir una demo del TMS</a></div>
+  </div>
+  <div class="win glass"><div data-mock="tms"></div></div>
+</section>
+
+<section class="sol sol-erp" data-s="erp" data-cam="960,1560,1.15,.62">
+  <div class="win glass"><div data-mock="erp"></div></div>
+  <div class="sol-t">
+    <h3><span class="caso">Facturo en un sistema y llevo el stock en otro</span><i class="pr"><svg aria-hidden="true"><use href="#p-ikardex"/></svg>&nbsp;iKARDEX <small>(ERP y facturación)</small></i></h3>
+    <p>Facturación y stock: emites comprobantes y controlas tu stock en la misma aplicación, por un mismo precio.</p>
+    <ul class="pts"><li>Facturación electrónica ilimitada, conectada con SUNAT</li><li>Stock por almacén o tienda</li><li>Avisos de productos con poco stock o por vencer</li></ul>
+    <p class="two"><a class="more" href="#contacto" data-interes="iKARDEX (ERP y facturación)">Pedir una demo de iKARDEX</a><a class="more" href="https://www.ikardex.com/">Ir a ikardex.com</a></p>
+  </div>
+</section>
+
+<section class="sol sol-dev" data-s="cot" data-cam="520,1240,.72,.3">
+  <div class="sol-t">
+    <h3><span class="caso">Cotizar una carga internacional me toma demasiado tiempo</span><i class="pr"><svg aria-hidden="true"><use href="#p-puerto"/></svg>&nbsp;Puerto <small>(Cotizador)</small></i></h3>
+    <p>Cotizador de transporte de carga: calcula cuánto cuesta traer o enviar mercancía al extranjero, por avión o por barco.</p>
+    <ul class="pts"><li>Vía aérea y marítima</li><li>Tarifas según peso, volumen, ruta y tipo de carga</li><li>Incluye recargos, como combustible y seguridad</li></ul>
+    <a class="more" href="#contacto" data-interes="Puerto (Cotizador)">Pedir una demo del cotizador</a>
+  </div>
+  <div class="win glass"><div data-mock="dev"></div></div>
+</section>
+
+<section class="sol sol-med" data-s="dev" data-cam="620,1230,1.2,.1">
+  <div class="sol-t row">
+    <h3><span class="caso">Mis sistemas no se comunican entre ellos</span><i class="pr"><svg aria-hidden="true"><use href="#p-taller"/></svg>&nbsp;Taller <small>(A medida)</small></i></h3>
+    <div><p>Software a medida: usas un producto listo, lo adaptamos o construimos uno nuevo: web, app móvil o integración entre los sistemas que ya usas.</p>
+    <a class="more" href="desarrollo-oscuro.html">Conocer cómo desarrollamos</a></div>
+  </div>
+</section>
+
+<section class="act" id="accion" data-s="accion" data-cam="565,1105,1.55,0" data-trip>
+  <div class="act-t">
+    <h2>Sigue un viaje, de la orden a la factura.</h2>
+    <p>Mueve la hora y mira qué registra cada sistema.</p>
+  </div>
+  <ol class="log" id="log">
+    <li data-at="0"><time>06:00</time><p><b><i class="pr"><svg aria-hidden="true"><use href="#p-ruta"/></svg>&nbsp;Ruta <small>(TMS)</small></i></b> Orden OS-00871 asignada a la unidad ABC-123</p></li>
+    <li data-at="160"><time>08:40</time><p><b><i class="pr"><svg aria-hidden="true"><use href="#p-vigia"/></svg>&nbsp;Vigía <small>(GPS)</small></i></b> Pasa por Huacho a 62 km/h</p></li>
+    <li data-at="292"><time>10:52</time><p><b><i class="pr"><svg aria-hidden="true"><use href="#p-vigia"/></svg>&nbsp;Vigía <small>(GPS)</small></i></b> Alerta: parada de 12 minutos</p></li>
+    <li data-at="570"><time>15:30</time><p><b><i class="pr"><svg aria-hidden="true"><use href="#p-vigia"/></svg>&nbsp;Vigía <small>(GPS)</small></i></b> Llega a Trujillo</p></li>
+    <li data-at="588"><time>15:48</time><p><b><i class="pr"><svg aria-hidden="true"><use href="#p-ikardex"/></svg>&nbsp;iKARDEX <small>(ERP)</small></i></b> Factura F001-000231 aceptada por SUNAT</p></li>
+  </ol>
+  <div class="scrub glass" data-lens>
+    <button id="play" type="button" aria-label="Pausar viaje"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="p1" d="M8 5v14l11-7z"/><path class="p2" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+    <output id="clock" for="hour">06:00</output>
+    <input id="hour" type="range" min="0" max="600" value="0" aria-label="Hora del viaje">
+    <span class="scrub-end">Callao a Trujillo</span>
+  </div>
+  <p class="sample">Recorrido y datos de ejemplo.</p>
+</section>
+
+<section class="why" id="porque" data-s="porque" data-cam="820,1500,1.1,.68">
+  <h2>Por qué trabajar con J2F</h2>
+  <div class="why-g">
+    <p class="big">Más de 15 años desarrollando software en Lima, sobre todo para transporte y logística.</p>
+    <dl><div><dt>Soporte 24/7</dt><dd>El soporte GPS contesta a cualquier hora, todos los días.</dd></div><div><dt>Información al momento</dt><dd>El rastreo muestra tus unidades en vivo y te avisa con alertas.</dd></div><div><dt>Atención personalizada</dt><dd>Hablas con el equipo que desarrolla y da soporte al sistema.</dd></div><div><dt>Facilidad de pago</dt><dd>Vemos contigo la forma de pago al preparar la cotización.</dd></div></dl>
+  </div>
+</section>
+
+<section class="proc" id="proceso" data-s="proceso" data-cam="620,1230,1.2,.1">
+  <h2>Cómo trabajamos</h2>
+  <ol class="steps glass"><li><h3>Análisis</h3><p>Revisamos cómo trabajas hoy y qué necesitas resolver.</p></li><li><h3>Diseño</h3><p>Definimos la solución, el alcance y los pasos contigo.</p></li><li><h3>Implementación</h3><p>Ponemos el sistema en marcha en tu empresa.</p></li><li><h3>Acompañamiento</h3><p>Damos soporte y el sistema sigue creciendo cuando tu empresa cambia.</p></li></ol>
+</section>
+
+<section class="d-faq faq-i" id="preguntas" data-s="preguntas" data-cam="820,1500,1.1,.6">
+  <h2>Lo que suelen preguntar antes de empezar</h2>
+  <div>
+    <details open><summary>¿Cuánto cuesta?</summary><p>Depende de qué sistema necesitas y, si es GPS, de cuántas unidades tienes. Cuéntanos tu caso y te enviamos una cotización.</p></details>
+    <details><summary>¿Puedo contratar solo el GPS o solo la facturación?</summary><p>Sí. Cada sistema se puede usar por separado y puedes sumar otro cuando lo necesites.</p></details>
+    <details><summary>¿Cuánto demora ponerlo en marcha?</summary><p>Depende del sistema y del tamaño de tu operación. Lo vemos contigo en la demostración.</p></details>
+    <details><summary>¿La facturación está conectada con SUNAT?</summary><p>Sí. Con iKARDEX emites comprobantes electrónicos conectados con SUNAT, sin límite de cantidad.</p></details>
+    <details><summary>¿Solo trabajan con empresas de transporte?</summary><p>No. Conocemos bien ese rubro, pero también trabajamos con empresas de otros sectores.</p></details>
+    <details><summary>¿A quién llamo si algo falla?</summary><p>Al soporte GPS, las 24 horas: <a href="tel:+51932478399">932 478 399</a>. Para los demás sistemas: <a href="tel:+51946180268">946 180 268</a>.</p></details>
+  </div>
+</section>
+
+<section class="cta" id="contacto" data-s="contacto" data-cam="690,1290,2.1,.3">
+  <div class="cta-t"><h2>Cuéntanos qué quieres controlar mejor.</h2>
+    <p>Te mostramos el sistema con un caso parecido al tuyo.</p>
+    <p class="dir"><a class="btn btn2 glass" href="https://wa.link/9wfqhu">Escribir por WhatsApp</a><a href="tel:+51946180268">Sistemas: 946 180 268</a><a href="tel:+51932478399">Soporte GPS, las 24 horas: 932 478 399</a><a href="mailto:informes@j2f.pe">informes@j2f.pe</a></p></div>
+  <div class="glass card"><form class="form" id="form" novalidate data-endpoint="">
+  <p class="hp" aria-hidden="true"><label>No llenar <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+  <div class="f"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" autocomplete="name" required aria-describedby="e-nombre"><p class="err" id="e-nombre" aria-live="polite"></p></div>
+  <div class="f"><label for="f-empresa">Empresa (opcional)</label><input id="f-empresa" name="empresa" autocomplete="organization"></div>
+  <div class="f"><label for="f-telefono">Celular</label><input id="f-telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-telefono"><p class="err" id="e-telefono" aria-live="polite"></p></div>
+  <div class="f"><label for="f-correo">Correo (opcional)</label><input id="f-correo" name="correo" type="email" autocomplete="email" aria-describedby="e-correo"><p class="err" id="e-correo" aria-live="polite"></p></div>
+  <div class="f wide"><label for="f-interes">Me interesa</label><select id="f-interes" name="interes"><option>Varias soluciones</option><option>Vigía (GPS)</option><option>Ruta (TMS)</option><option>iKARDEX (ERP y facturación)</option><option>Puerto (Cotizador)</option><option>Taller (A medida)</option></select></div>
+  <div class="f wide"><label for="f-mensaje">Mensaje (opcional)</label><textarea id="f-mensaje" name="mensaje" rows="3"></textarea></div>
+  <div class="wide form-end"><button class="btn" type="submit">Solicitar demostración</button><p>Al continuar eliges si lo envías por WhatsApp o por correo. <a href="privacidad-oscuro.html">Cómo cuidamos tus datos</a></p></div>
+  <div class="wide ok" id="form-ok" tabindex="-1" role="status"></div>
+</form>
+</div>
+</section>
+</main>
+<a class="wa-f fuera" href="https://wa.link/9wfqhu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.300 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.700-2.200-1.200-1 .9c-1-.4-1.900-1.300-2.300-2.300l.9-1-1.200-2.200z" fill="currentColor"/></svg>WhatsApp</a>
+
+<footer class="foot">
+  <img src="assets/logo-j2f-oscuro.svg" alt="J2F" width="120" height="45" loading="lazy">
+  <p>Soluciones de Información<br>RUC 20603946414<br>Jr. Pelitres 1880, Urb. San Hilarión, San Juan de Lurigancho, Lima</p>
+  <nav aria-label="Sistemas"><a href="https://gps.j2f.pe/"><i class="pr"><svg aria-hidden="true"><use href="#p-vigia"/></svg>&nbsp;Vigía <small>(GPS)</small></i></a><a href="#soluciones"><i class="pr"><svg aria-hidden="true"><use href="#p-ruta"/></svg>&nbsp;Ruta <small>(TMS)</small></i></a><a href="https://www.ikardex.com/"><i class="pr"><svg aria-hidden="true"><use href="#p-ikardex"/></svg>&nbsp;iKARDEX <small>(ERP)</small></i></a><a href="#soluciones"><i class="pr"><svg aria-hidden="true"><use href="#p-puerto"/></svg>&nbsp;Puerto <small>(Cotizador)</small></i></a><a href="desarrollo-oscuro.html"><i class="pr"><svg aria-hidden="true"><use href="#p-taller"/></svg>&nbsp;Taller <small>(A medida)</small></i></a></nav>
+  <nav aria-label="Enlaces"><a href="https://facebook.com/j2fperu">Facebook</a><a href="https://tiktok.com/@j2f.2024">TikTok</a><a href="https://wa.link/9wfqhu">WhatsApp</a><a href="privacidad-oscuro.html">Privacidad</a></nav>
+  <p class="cr">© <span data-year></span> J2F. Las pantallas son de referencia, con datos de ejemplo.</p>
+</footer>
+<script src="js/peru.js?v=67070421"></script><script src="js/mock.js?v=9d66a012"></script><script src="js/base.js?v=a8e8cd34"></script><script src="js/tema.js?v=d37c4719"></script><script src="js/oscuro.js?v=bb6532a2"></script>
+</body></html>
