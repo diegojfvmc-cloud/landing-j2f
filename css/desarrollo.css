@@ -1,0 +1,16 @@
+/* Página de desarrollo. Usa las variables del tema activo (claro.css u oscuro.css). */
+.d{--p:max(clamp(20px,3.2vw,56px),calc((100vw - 1680px)/2 + 56px))}
+.tema-oscuro .d{--p:clamp(20px,5.5vw,88px)}
+.d>section:not(.proc,.cta){padding:clamp(80px,13vh,150px) var(--p)}
+.d-hero{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,6vw,96px);align-items:end}
+.tema-claro .d>.d-hero{padding-top:clamp(32px,6vh,72px)}.tema-oscuro .d>.d-hero{min-height:100svh;padding-bottom:9vh}
+.d-hero h1{font-size:clamp(2.6rem,6.1vw,6rem);line-height:.98}.d-hero>div>p{margin:26px 0;max-width:34em;color:var(--soft);font-size:1.15rem}.d-hero .acts{align-items:center;margin:0}
+.d-doc{padding:clamp(20px,2.2vw,32px)}.tema-claro .d>.d-hero{background:var(--blue);color:#fff}.tema-claro .d-hero>div:not(.d-doc)>p{color:#e6edff}.tema-claro .d-hero .lnk{color:#fff}.tema-claro .d-hero .btn{background:#fff;color:var(--deep)}.tema-claro .d-hero .btn:hover{background:#d5e1ff}.tema-claro .d-hero :focus-visible{outline-color:#fff}.tema-claro .d-doc{background:#fff;color:var(--ink)}.tema-claro .d-doc dl>div{border-color:var(--line)}.d-doc h2{font-size:1.7rem;letter-spacing:-.025em}.d-doc dl{margin:22px 0 16px}.d-doc dl>div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1px solid rgba(255,255,255,.3)}.d-doc dd{text-align:right;font-weight:500}.d .d-doc>p{margin:0;font-size:1rem;color:inherit!important}
+.d-what dl{margin-top:clamp(36px,6vh,72px)}.d-what dl>div{display:grid;grid-template-columns:7fr 5fr;gap:24px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line)}.d-what dt{font-size:clamp(1.5rem,2.8vw,2.6rem);font-weight:500;letter-spacing:-.03em;line-height:1.1}.d-what dd{color:var(--soft)}
+.tema-claro .d-what{background:var(--gray)}.tema-claro .d-what dl>div{border-color:#b3c4e6}
+.d-work{display:grid;gap:clamp(48px,9vh,104px)}.d-work article{display:grid;grid-template-columns:8fr 4fr;gap:clamp(24px,4vw,72px);align-items:center}.d-work article:nth-of-type(even){grid-template-columns:4fr 8fr}.d-work article:nth-of-type(even) .win{order:2}.d-work article>*{min-width:0}
+.d-work article>div>h3{font-size:clamp(1.6rem,2.4vw,2.3rem);font-weight:500;letter-spacing:-.03em}.d-work article>div>p{margin:12px 0;color:var(--soft);max-width:26em}.d-note{color:var(--soft);font-size:1rem}
+.tema-claro .d-work .win{background:var(--gray);padding:clamp(18px,3vw,52px)}.tema-claro .d-work article:nth-of-type(even) .win{background:var(--blue)}.tema-claro .d-work article:nth-of-type(3) .win{background:var(--deep)}
+.tema-claro .d-hero h1{font-size:clamp(2.3rem,4.4vw,4.2rem);line-height:1.03}.tema-claro .d-what dt{font-size:clamp(1.4rem,2vw,1.95rem)}.tema-claro .d>section:not(.proc,.cta){padding-block:clamp(64px,10vh,116px)}.tema-claro .d>.d-faq{padding-top:0!important}
+@media (max-width:960px){.d-hero,.d-work article,.d-work article:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.d-work article:nth-of-type(even) .win{order:0}}
+@media (max-width:640px){.d-what dl>div{grid-template-columns:1fr;gap:6px}.tema-oscuro .d>.d-hero{min-height:0;padding-top:36vh}}
