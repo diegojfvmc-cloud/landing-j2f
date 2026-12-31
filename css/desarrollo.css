@@ -1,5 +1,5 @@
 /* Página de desarrollo. Usa las variables del tema activo (claro.css u oscuro.css). */
-.d{--p:max(clamp(20px,3.2vw,56px),calc((100vw - 1680px)/2 + 56px))}
+.d{--p:max(clamp(20px,3.2vw,56px),calc((100% - var(--ancho,1320px))/2 + var(--pad,56px)))}
 .tema-oscuro .d{--p:clamp(20px,5.5vw,88px)}
 .d>section:not(.proc,.cta){padding:clamp(80px,13vh,150px) var(--p)}
 .d-hero{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,6vw,96px);align-items:end}
@@ -9,8 +9,21 @@
 .d-what dl{margin-top:clamp(36px,6vh,72px)}.d-what dl>div{display:grid;grid-template-columns:7fr 5fr;gap:24px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line)}.d-what dt{font-size:clamp(1.5rem,2.8vw,2.6rem);font-weight:500;letter-spacing:-.03em;line-height:1.1}.d-what dd{color:var(--soft)}
 .tema-claro .d-what{background:var(--gray)}.tema-claro .d-what dl>div{border-color:#b3c4e6}
 .d-work{display:grid;gap:clamp(48px,9vh,104px)}.d-work article{display:grid;grid-template-columns:8fr 4fr;gap:clamp(24px,4vw,72px);align-items:center}.d-work article:nth-of-type(even){grid-template-columns:4fr 8fr}.d-work article:nth-of-type(even) .win{order:2}.d-work article>*{min-width:0}
-.d-work article>div>h3{font-size:clamp(1.6rem,2.4vw,2.3rem);font-weight:500;letter-spacing:-.03em}.d-work article>div>p{margin:12px 0;color:var(--soft);max-width:26em}.d-note{color:var(--soft);font-size:1rem}
+.d-work article>div>h3{font-size:clamp(1.6rem,2.4vw,2.3rem);font-weight:500;letter-spacing:-.03em;line-height:1.2;text-wrap:balance}.d-work article>div>p{margin:12px 0;color:var(--soft);max-width:26em}.d-note{color:var(--soft);font-size:1rem}
 .tema-claro .d-work .win{background:var(--gray);padding:clamp(18px,3vw,52px)}.tema-claro .d-work article:nth-of-type(even) .win{background:var(--blue)}.tema-claro .d-work article:nth-of-type(3) .win{background:var(--deep)}
 .tema-claro .d-hero h1{font-size:clamp(2.3rem,4.4vw,4.2rem);line-height:1.03}.tema-claro .d-what dt{font-size:clamp(1.4rem,2vw,1.95rem)}.tema-claro .d>section:not(.proc,.cta){padding-block:clamp(64px,10vh,116px)}.tema-claro .d>.d-faq{padding-top:0!important}
 @media (max-width:960px){.d-hero,.d-work article,.d-work article:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.d-work article:nth-of-type(even) .win{order:0}}
 @media (max-width:640px){.d-what dl>div{grid-template-columns:1fr;gap:6px}.tema-oscuro .d>.d-hero{min-height:0;padding-top:36vh}}
+@media (min-width:961px){.tema-claro .d-hero h1{font-size:clamp(2.2rem,3.3vw,3.1rem);line-height:1.08}.tema-claro .d>section:not(.proc,.cta){padding-block:clamp(56px,8vh,84px)}.tema-claro .d-what dt{font-size:clamp(1.3rem,1.7vw,1.6rem)}.tema-claro .d-work{gap:clamp(40px,7vh,72px)}.tema-claro .d-work article>div>h3{font-size:clamp(1.4rem,1.9vw,1.8rem)}}
+/* Fondos de los banners: la ruta en el TMS, piezas conectadas en Desarrollo. En celular van sin dibujo. */
+.d-ruta,.d-piezas{display:none}
+@media (min-width:961px){
+  .tema-claro .d-hero{position:relative;overflow:hidden;align-items:center}.tema-claro .d-hero>*{position:relative}
+  .tema-claro .d-hero>:is(.d-ruta,.d-piezas){display:block;position:absolute;inset:0}
+  .d-ruta{--m-sea:transparent;--m-land:#2a6cd6;--m-road:#6b9bea;--m-ac:#fff;--m-ink:#cfdefc;--m-bg:#1a5fcc}
+  .d-ruta .pe-map,.d-piezas svg{position:absolute;left:calc(50% - 712px);width:1425px;height:100%;overflow:visible}.d-ruta .pe-route{stroke-width:3.5px}
+  .pz-f{fill:#2a6cd6;stroke:#6b9bea;stroke-width:1.5}.pz-l{fill:none;stroke:#6b9bea;stroke-width:1.5}.pz-s{fill:#6b9bea}.pz-u{fill:none;stroke:#8fb3f2;stroke-width:2.5}.pz-v{fill:none;stroke:#fff;stroke-width:2.5;stroke-dasharray:14 66;animation:pz 2.4s linear infinite}.pz-n{fill:#fff}
+}
+@media (max-width:1259px){.d-ruta .pe-city{display:none}}
+@keyframes pz{from{stroke-dashoffset:80}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.pz-v{animation:none}}

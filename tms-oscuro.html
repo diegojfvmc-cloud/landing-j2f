@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<script>try{if(sessionStorage.getItem('j2f-paso'))document.documentElement.classList.add('llega')}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software TMS para empresas de transporte de carga en Perú | J2F</title>
+<meta name="description" content="Ruta es el TMS de J2F: cotizaciones, órdenes, viajes, gastos, peajes, liquidaciones, flota y taller en un solo sistema. Pide una demostración.">
+<meta name="theme-color" content="#071b31">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/favicon-j2f.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/relieve.webp">
+<link rel="stylesheet" href="css/mock.css?v=af6af420"><link rel="stylesheet" href="css/oscuro.css?v=2f7d396b"><link rel="stylesheet" href="css/comun.css?v=d539515c">
+<link rel="canonical" href="https://www.j2f.pe/tms.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Software TMS para empresas de transporte de carga en Perú | J2F">
+<meta property="og:description" content="Ruta es el TMS de J2F: cotizaciones, órdenes, viajes, gastos, peajes, liquidaciones, flota y taller en un solo sistema. Pide una demostración.">
+<meta property="og:image" content="https://www.j2f.pe/assets/og-j2f-marca.jpg">
+<meta property="og:url" content="https://www.j2f.pe/tms.html">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/desarrollo.css?v=8a3e4f02">
+</head>
+<body class="tema-oscuro"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="p-vigia" viewBox="0 0 100 100"><clipPath id="pc-vigia"><path d="M-20 6H120V94H-20z"/></clipPath><g clip-path="url(#pc-vigia)"><path d="M3 -10L44.77 76.2Q50 87 55.23 76.2L97 -10" fill="none" stroke="currentColor" stroke-width="18"/></g><circle cx="50" cy="20" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol><symbol id="p-ruta" viewBox="0 0 100 100"><clipPath id="pc-ruta"><path d="M-20 6H120V94H-20z"/></clipPath><g clip-path="url(#pc-ruta)"><path d="M19 66L19 30Q19 15 34 15L65 15Q80 15 80 30L80 39Q80 54 65 54L61 54Q46 54 55.94 65.23L92 106" fill="none" stroke="currentColor" stroke-width="18"/></g><circle cx="19" cy="82" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol><symbol id="p-ikardex" viewBox="0 0 100 100"><path d="M26 43L46 43Q50 43 50 47L50 85" fill="none" stroke="currentColor" stroke-width="18"/><path d="M20 85H80" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="50" cy="17" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol><symbol id="p-puerto" viewBox="0 0 100 100"><path d="M19 94L19 34Q19 15 38 15L65 15Q84 15 84 34L84 47Q84 66 65 66L19 66" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="51.5" cy="40.5" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol><symbol id="p-taller" viewBox="0 0 100 100"><path d="M8 15H92M50 15V62" fill="none" stroke="currentColor" stroke-width="18"/><circle cx="50" cy="82" r="12.5" fill="var(--pp,#9eb6f2)"/></symbol></svg>
+<a class="skip" href="#main">Ir al contenido</a>
+<canvas id="map" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="lens"></defs></svg>
+
+<header class="dock glass" data-lens>
+  <a href="oscuro.html" class="logo"><img src="assets/logo-j2f-oscuro.svg" alt="J2F, inicio" width="92" height="34"></a>
+  <nav id="menu" data-menu aria-label="Principal"><a href="oscuro.html">Inicio</a><a href="#incluye">Qué incluye</a><a href="#pantallas">Pantallas</a><a href="#proceso">Cómo funciona</a><a href="#preguntas">Preguntas</a><a class="tema-m" href="tms.html" data-tema="claro"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></g></svg>Cambiar al tema Esencial</a></nav>
+  <div class="temas" role="group" aria-label="Tema del sitio"><a class="tema" href="tms.html" data-tema="claro" aria-label="Cambiar al tema Esencial" title="Cambiar al tema Esencial"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></g></svg><span>Esencial</span></a><span class="t-on" aria-current="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ruta Viva</span></div>
+  <a class="btn" href="#contacto">Pedir demo</a>
+  <button class="burger" data-burger aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main id="main" class="d">
+<section class="d-hero" id="inicio" data-s="inicio" data-cam="480,1180,1.1,.2">
+  <div><h1>Controla cada viaje, de la cotización a la liquidación.</h1>
+    <p>Ruta reúne tus órdenes, unidades, conductores y gastos en un solo sistema. Ves qué viaje va tarde, qué falta rendir y cuánto te dejó cada servicio.</p>
+    <div class="acts"><a class="btn" href="#contacto">Pedir una demo del TMS</a><a class="lnk more" href="#incluye">Ver qué incluye</a></div></div>
+  <div class="d-doc glass"><h2>Liquidación OV-0142</h2>
+    <dl><div><dt>Adelanto</dt><dd>S/ 800.00</dd></div><div><dt>Combustible</dt><dd>S/ 420.00</dd></div><div><dt>Peajes</dt><dd>S/ 186.40</dd></div><div><dt>Viáticos</dt><dd>S/ 120.00</dd></div><div><dt>Por devolver</dt><dd>S/ 73.60</dd></div></dl>
+    <p>Liquidación de ejemplo</p></div>
+</section>
+
+<section class="d-what" id="incluye" data-s="incluye" data-cam="760,1400,1.25,.5">
+  <h2>Qué incluye Ruta</h2>
+  <dl><div><dt>Cotizaciones</dt><dd>Fletes y carga pesada con distancia, peajes y margen. También paquetería y última milla.</dd></div><div><dt>Órdenes y viajes</dt><dd>Una o varias órdenes en el mismo viaje, con sus paradas en orden y un calendario por unidad.</dd></div><div><dt>Gastos y liquidación</dt><dd>Adelantos, combustible, peajes y viáticos con su comprobante, su aprobación y el saldo de cada viaje.</dd></div><div><dt>El conductor, desde su celular</dt><dd>Ve su viaje, registra sus gastos y entrega con foto y firma de quien recibe.</dd></div><div><dt>Unidades de terceros</dt><dd>Viajes con otros transportistas, con su costo y lo que falta liquidarles.</dd></div><div><dt>Flota y taller</dt><dd>Mantenimiento por kilómetros o por fecha, órdenes de taller, repuestos y llantas de cada unidad.</dd></div><div><dt>Documentos</dt><dd>Los papeles de cada viaje en un solo buscador, y avisos de lo que está por vencer.</dd></div><div><dt>Por facturar</dt><dd>Los viajes terminados pasan a una lista por facturar, junto con sus estadías y falsos fletes.</dd></div><div><dt>Portal para tu cliente</dt><dd>Pide un transporte, sigue sus entregas y descarga sus documentos sin llamarte.</dd></div><div><dt>Reportes</dt><dd>Margen por viaje y por cliente, entregas a tiempo y gastos de la operación.</dd></div></dl>
+</section>
+
+<section class="d-work" id="pantallas" data-s="pantallas" data-cam="960,1560,1.15,.62">
+  <h2>Lo que cambia en tu día a día</h2>
+  <article><div class="win glass"><div data-mock="tms"></div></div><div><h3>Programas sin cruzar unidades</h3><p>Ves qué unidad y qué conductor lleva cada orden. Si ya están ocupados en ese horario, el sistema no deja asignarlos dos veces.</p></div></article>
+  <article><div class="win glass"><div data-mock="liq"></div></div><div><h3>Liquidas sin perseguir papeles</h3><p>Cada gasto entra con su comprobante. Si alguien registra el mismo dos veces, el sistema lo marca y no lo suma.</p></div></article>
+  <article><div class="win glass"><div data-mock="flota"></div></div><div><h3>Te enteras antes de que algo venza</h3><p>Documentos, mantenimientos y llantas de cada unidad. La que está en taller no se puede programar.</p></div></article>
+  <p class="d-note">Pantallas de referencia con datos de ejemplo.</p>
+</section>
+
+<section class="proc" id="proceso" data-s="proceso" data-cam="620,1230,1.2,.1"><div class="g">
+  <h2>Un viaje, de principio a fin</h2>
+  <ol class="steps glass"><li><h3>Cotizas</h3><p>Calculas el flete y envías la cotización. Cuando la aceptan, se crea la orden.</p></li><li><h3>Programas</h3><p>Asignas la unidad y el conductor, y ordenas las paradas.</p></li><li><h3>Entregas</h3><p>El conductor marca cada parada y sube la foto de la entrega.</p></li><li><h3>Liquidas</h3><p>Cierras los gastos del viaje y lo pasas a facturar.</p></li></ol>
+</div></section>
+
+<section class="d-faq" id="preguntas" data-s="preguntas" data-cam="820,1500,1.1,.5">
+  <h2>Preguntas frecuentes</h2>
+  <div>
+    <details open><summary>¿Cuánto cuesta?</summary><p>Depende de los módulos que uses y del tamaño de tu operación. Después de la demostración te enviamos una cotización.</p></details>
+    <details><summary>¿Tengo que contratar todo?</summary><p>No. Se activan los módulos que necesitas y puedes sumar otros después.</p></details>
+    <details><summary>¿Sirve si trabajo con unidades de terceros?</summary><p>Sí. Puedes registrar viajes con unidades propias o de otros transportistas, y ver a quién le falta liquidar.</p></details>
+    <details><summary>¿Se conecta con mi GPS?</summary><p>Puede recibir la ubicación de tus unidades desde una plataforma GPS. En la demostración vemos cuál usas y qué hace falta para conectarla.</p></details>
+    <details><summary>¿Puedo traer mi información de Excel?</summary><p>Sí. Clientes, personal y vehículos se cargan desde un archivo de Excel o CSV. El sistema revisa los datos antes de guardarlos.</p></details>
+    <details><summary>¿A quién llamo si algo falla?</summary><p>Al equipo que desarrolla el sistema: <a href="tel:+51946180268">946 180 268</a>.</p></details>
+  </div>
+</section>
+<section class="cta" id="contacto" data-s="contacto" data-cam="690,1290,2.1,.3">
+  <div class="cta-t"><h2>Cuéntanos cómo llevas tus viajes hoy.</h2><p>En la demostración recorremos el sistema con un viaje parecido a los tuyos.</p>
+    <p class="dir"><a class="btn btn2 glass" href="https://wa.link/9wfqhu">Escribir por WhatsApp</a><a href="tel:+51946180268">Sistemas: 946 180 268</a><a href="tel:+51932478399">Soporte GPS, las 24 horas: 932 478 399</a><a href="mailto:informes@j2f.pe">informes@j2f.pe</a></p></div>
+  <div class="glass card"><form class="form" id="form" novalidate data-endpoint="">
+  <p class="hp" aria-hidden="true"><label>No llenar <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+  <div class="f"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" autocomplete="name" required aria-describedby="e-nombre"><p class="err" id="e-nombre" aria-live="polite"></p></div>
+  <div class="f"><label for="f-empresa">Empresa (opcional)</label><input id="f-empresa" name="empresa" autocomplete="organization"></div>
+  <div class="f"><label for="f-telefono">Celular</label><input id="f-telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-telefono"><p class="err" id="e-telefono" aria-live="polite"></p></div>
+  <div class="f"><label for="f-correo">Correo (opcional)</label><input id="f-correo" name="correo" type="email" autocomplete="email" aria-describedby="e-correo"><p class="err" id="e-correo" aria-live="polite"></p></div>
+  <div class="f wide"><label for="f-interes">Me interesa</label><select id="f-interes" name="interes"><option>Ruta (TMS)</option><option>Ruta (TMS) y Vigía (GPS)</option><option>Ruta (TMS) y facturación</option><option>Varias soluciones</option></select></div>
+  <div class="f wide"><label for="f-mensaje">Mensaje (opcional)</label><textarea id="f-mensaje" name="mensaje" rows="3"></textarea></div>
+  <div class="wide form-end"><button class="btn" type="submit">Pedir demostración</button><p>Al continuar eliges si lo envías por WhatsApp o por correo. <a href="privacidad-oscuro.html">Cómo cuidamos tus datos</a></p></div>
+  <div class="wide ok" id="form-ok" tabindex="-1" role="status"></div>
+</form>
+</div>
+</section>
+</main>
+
+<a class="wa-f fuera" href="https://wa.link/9wfqhu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.300 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.700-2.200-1.200-1 .9c-1-.4-1.900-1.300-2.300-2.300l.9-1-1.200-2.200z" fill="currentColor"/></svg>WhatsApp</a>
+
+<footer class="foot">
+  <img src="assets/logo-j2f-oscuro.svg" alt="J2F" width="120" height="45" loading="lazy">
+  <p>Soluciones de Información<br>RUC 20603946414<br>Jr. Pelitres 1880, Urb. San Hilarión, San Juan de Lurigancho, Lima</p>
+  <nav aria-label="Sistemas"><a href="https://gps.j2f.pe/"><i class="pr"><svg aria-hidden="true"><use href="#p-vigia"/></svg>&nbsp;Vigía <small>(GPS)</small></i></a><a href="tms-oscuro.html"><i class="pr"><svg aria-hidden="true"><use href="#p-ruta"/></svg>&nbsp;Ruta <small>(TMS)</small></i></a><a href="https://www.ikardex.com/"><i class="pr"><svg aria-hidden="true"><use href="#p-ikardex"/></svg>&nbsp;iKARDEX <small>(ERP)</small></i></a><a href="oscuro.html#soluciones"><i class="pr"><svg aria-hidden="true"><use href="#p-puerto"/></svg>&nbsp;Puerto <small>(Cotizador)</small></i></a><a href="desarrollo-oscuro.html"><i class="pr"><svg aria-hidden="true"><use href="#p-taller"/></svg>&nbsp;Taller <small>(A medida)</small></i></a></nav>
+  <nav aria-label="Enlaces"><a href="https://facebook.com/j2fperu">Facebook</a><a href="https://tiktok.com/@j2f.2024">TikTok</a><a href="https://wa.link/9wfqhu">WhatsApp</a><a href="privacidad-oscuro.html">Privacidad</a></nav>
+  <p class="cr">© <span data-year></span> J2F. Las pantallas son de referencia, con datos de ejemplo.</p>
+</footer>
+<script src="js/peru.js?v=67070421"></script><script src="js/mock.js?v=9768dd42"></script><script src="js/base.js?v=a8e8cd34"></script><script src="js/tema.js?v=d37c4719"></script><script src="js/oscuro.js?v=bb6532a2"></script>
+</body></html>

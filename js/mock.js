@@ -1,4 +1,4 @@
-/* Pantallas de referencia de los productos J2F. Datos de ejemplo. Uso: <div data-mock="gps|tms|erp|dev"> */
+/* Pantallas de referencia de los productos J2F. Datos de ejemplo. Uso: <div data-mock="gps|tms|liq|flota|erp|dev"> */
 (function () {
   'use strict';
   function speed() {
@@ -25,6 +25,19 @@
           }).join('') + '</div></div>';
         }).join('') + '</div></div>';
     },
+    liq: function () {
+      var g = [['Combustible', 'Factura', '420.00', 'Aprobado', 'ok'], ['Peajes de la ruta', '6 boletas', '186.40', 'Aprobado', 'ok'], ['Viáticos', 'Boleta', '120.00', 'Aprobado', 'ok'], ['Combustible', 'Misma factura', '420.00', 'Repetido', 'warn']];
+      return '<div class="m m-liq"><div class="m-top"><strong>Liquidación OV-0142</strong><span class="mu">Callao a Trujillo</span><span class="m-btn sp">Liquidar viaje</span></div>' +
+        '<div class="m-gas"><p class="mu">ABC-123, conductor J. Ramos</p><table><tr><th>Gasto</th><th>Comprobante</th><th>Estado</th><th>Monto</th></tr>' + g.map(function (r) { return '<tr' + (r[4] === 'warn' ? ' class="no"' : '') + '><td>' + r[0] + '</td><td>' + r[1] + '</td><td><span class="m-tag ' + r[4] + '">' + r[3] + '</span></td><td>S/ ' + r[2] + '</td></tr>'; }).join('') + '</table></div>' +
+        '<div class="m-sal"><p><span>Adelanto</span><b>S/ 800.00</b></p><p><span>Gastos aprobados</span><b>S/ 726.40</b></p><p class="m-fin"><span>Por devolver</span><b>S/ 73.60</b></p></div></div>';
+    },
+    flota: function () {
+      var u = [['ABC-123', 'En ruta', 'ok', 'Callao a Trujillo'], ['BDF-458', 'Disponible', '', 'Base Callao'], ['C2K-910', 'En taller', 'warn', 'Cambio de frenos'], ['AXR-207', 'Disponible', '', 'Base Callao'], ['F7P-332', 'En ruta', 'ok', 'Callao a Chimbote']];
+      var v = [['SOAT', 'BDF-458', 'En 12 días'], ['Cambio de aceite', 'ABC-123', 'En 1,200 km'], ['Revisión técnica', 'AXR-207', 'En 20 días'], ['Licencia de conducir', 'L. Quispe', 'En 28 días']];
+      return '<div class="m m-flota"><div class="m-top"><strong>Flota</strong><span class="mu">5 unidades</span><div class="m-seg sp"><span class="on">Unidades</span><span>Taller</span><span>Llantas</span></div></div>' +
+        '<div class="m-uni"><table><tr><th>Unidad</th><th>Estado</th><th>Detalle</th></tr>' + u.map(function (r) { return '<tr><td><b>' + r[0] + '</b></td><td><span class="m-tag ' + r[2] + '">' + r[1] + '</span></td><td>' + r[3] + '</td></tr>'; }).join('') + '</table></div>' +
+        '<div class="m-ven"><h4>Por vencer</h4>' + v.map(function (r) { return '<p><b>' + r[0] + '</b><span>' + r[2] + '</span><small>' + r[1] + '</small></p>'; }).join('') + '</div></div>';
+    },
     erp: function () {
       return '<div class="m m-erp"><div class="m-top"><strong>iKARDEX</strong><div class="m-seg"><span class="on">Ventas</span><span>Inventario</span><span>Reportes</span></div><span class="m-btn sp">Emitir</span></div>' +
         '<div class="m-doc"><header><div><h4>Factura electrónica</h4><span class="mu">F001-000231</span></div><span class="m-tag ok" style="align-self:start">Aceptada por SUNAT</span></header><p><span class="mu">Cliente</span><br><b>Agroexport Norte</b></p>' +
@@ -38,7 +51,7 @@
         '<div class="m-quote"><b style="font-size:1.2em">2 tarifas para esta ruta</b><div class="m-opt on"><p><span>Tarifa A</span><span>US$ 1,480</span></p><p><span>Flete</span><span>US$ 1,210</span></p><p><span>Combustible</span><span>US$ 180</span></p><p><span>Seguridad</span><span>US$ 90</span></p></div><div class="m-opt"><p><span>Tarifa B</span><span>US$ 1,655</span></p><p><span>Flete</span><span>US$ 1,390</span></p><p><span>Recargos</span><span>US$ 265</span></p></div></div></div>';
     }
   };
-  var label = { gps: 'Pantalla de rastreo GPS: lista de unidades, mapa de la costa y velocidad del viaje', tms: 'Pantalla de programación: viajes del día por unidad', erp: 'Pantalla de iKARDEX: factura electrónica y stock por almacén', dev: 'Pantalla del cotizador de carga: ruta, peso y comparación de tarifas' };
+  var label = { gps: 'Pantalla de rastreo GPS: lista de unidades, mapa de la costa y velocidad del viaje', tms: 'Pantalla de programación: viajes del día por unidad', liq: 'Pantalla de liquidación: gastos del viaje, comprobantes y saldo por devolver', flota: 'Pantalla de flota: estado de cada unidad y documentos o mantenimientos por vencer',erp: 'Pantalla de iKARDEX: factura electrónica y stock por almacén', dev: 'Pantalla del cotizador de carga: ruta, peso y comparación de tarifas' };
   window.J2FMock = M;
   document.querySelectorAll('[data-mock]').forEach(function (el) {
     var k = el.getAttribute('data-mock'); el.setAttribute('role', 'img'); el.setAttribute('aria-label', label[k] + '. Datos de ejemplo.'); el.innerHTML = M[k]();

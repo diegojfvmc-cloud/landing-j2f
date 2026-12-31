@@ -14,6 +14,9 @@
       });
     });
   }
+  // fondo del banner del TMS: la costa y la ruta Callao a Trujillo
+  var ruta = document.querySelector('[data-ruta]');
+  if (ruta && window.Peru) ruta.innerHTML = Peru.svg({ box: [-60, 880, 1170, 450], fs: 13, cities: { Trujillo: 'l', Chimbote: 'l', Huarmey: 'l', Huacho: 'l', Lima: 'l' }, route: ['norte', 0, .47], live: [['norte', .02, .47, 46], ['central', .1, .5, 60]] });
   var sis = document.querySelector('.sis-l'), why = document.querySelector('.why-l');
   if (sis) lista(sis, 'sis-js');
   if (!why) return;

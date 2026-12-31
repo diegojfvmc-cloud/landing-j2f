@@ -91,3 +91,12 @@
 .m-job{z-index:1}.m-now{z-index:0}
 /* En contenedores angostos el texto no baja de un tamaño legible */
 @container (max-width:620px){.m-gps,.m-tms{font-size:10px}.m-erp,.m-dev{font-size:max(11px,2cqw)}}
+/* Liquidación y flota (página del TMS) */
+.m-liq,.m-flota{font-size:max(9px,1.62cqw)}.m-liq table,.m-flota table{width:100%;border-collapse:collapse}
+.m-liq{grid-template:auto 1fr/1.9fr 1fr}.m-liq .m-top,.m-flota .m-top{grid-column:1/-1}
+.m-gas{padding:1.4em 2em 1.8em}.m-gas .mu{margin-bottom:.8em}.m-gas .no td:not(:nth-child(3)){color:var(--m-mut);text-decoration:line-through}
+.m-sal{padding:1.8em 1.6em;background:var(--m-panel);display:grid;gap:1.1em;align-content:start}.m-sal p{display:grid;gap:.1em}.m-sal span{color:var(--m-mut)}.m-sal b{font-size:1.25em}.m-sal .m-fin{padding-top:1.1em;border-top:1px solid var(--m-line)}.m-sal .m-fin b{font-size:1.9em;letter-spacing:-.02em}
+.m-flota{grid-template:auto 1fr/1.5fr 1fr}.m-uni{padding:1.2em 2em 1.8em}.m-uni td:last-child,.m-uni th:last-child{color:var(--m-mut)}
+.m-ven{padding:1.6em 1.6em 1.8em;background:var(--m-panel)}.m-ven h4{font-size:1.2em;font-weight:700;margin-bottom:.4em}.m-ven p{display:grid;grid-template-columns:1fr auto;gap:0 1em;padding:.7em 0;border-bottom:1px solid var(--m-line)}.m-ven p:last-child{border:0}.m-ven span{color:var(--m-warn);font-weight:600}
+@container (max-width:620px){.m-liq,.m-flota{grid-template:auto auto auto/1fr;font-size:max(11px,2cqw)}.m-gas,.m-uni,.m-sal,.m-ven{padding:1.3em}.m-liq .m-top .mu,.m-flota .m-seg{display:none}.m-sal{grid-template-columns:1fr 1fr}.m-sal .m-fin{grid-column:1/-1}}
+@container (max-width:420px){.m-gas th:nth-child(2),.m-gas td:nth-child(2){display:none}.m-liq .m-top{gap:.6em;padding-inline:1em}.m-liq .m-top strong{font-size:1.2em}}
